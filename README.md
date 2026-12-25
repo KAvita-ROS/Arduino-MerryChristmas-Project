@@ -4,7 +4,7 @@ I built this mainly to practice working with I2C LCDs, basic LED sequencing, and
 
 ## What I Used (Components)
 * 1x Arduino Uno
-* 1x Passive Buzzer *(make sure it's passive, active buzzers only make one beep sound)*
+* 1x Passive Buzzer 
 * 3x LEDs (I used Red, Green, and Yellow for the Christmas vibe)
 * 3x 220Ω Resistors
 * 1x 16x2 LCD Display with an I2C module
